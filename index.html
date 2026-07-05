@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Principio de Bernoulli</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f7fc;color:#333}
+header{background:#1e88e5;color:#fff;text-align:center;padding:30px}
+nav{background:#1565c0;padding:15px;text-align:center}
+nav a{color:#fff;text-decoration:none;margin:0 15px;font-weight:bold}
+.contenedor{width:90%;max-width:1000px;margin:auto;padding:20px}
+.card{background:#fff;padding:20px;margin:20px 0;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+button{background:#1e88e5;color:#fff;border:none;padding:12px 20px;border-radius:5px;cursor:pointer;margin-top:10px}
+button:hover{background:#1565c0}
+#resultado{margin-top:15px;font-weight:bold;color:#0d47a1}
+footer{background:#1e88e5;color:#fff;text-align:center;padding:15px;margin-top:30px}
+</style>
+</head>
+<body>
+<header>
+<h1>Principio de Bernoulli</h1>
+<p>Aplicación del principio físico en fluidos</p>
+</header>
+<nav>
+<a href="#quees">¿Qué es?</a>
+<a href="#importancia">Importancia</a>
+<a href="#ejemplo">Ejemplo</a>
+</nav>
+<div class="contenedor">
+<section class="card" id="quees">
+<h2>¿Qué es el Principio de Bernoulli?</h2>
+<p>El principio de Bernoulli establece que cuando la velocidad de un fluido aumenta, la presión disminuye. Este principio es fundamental en la física y tiene aplicaciones en la aviación, medicina e ingeniería.</p>
+</section>
+<section class="card" id="importancia">
+<h2>Importancia</h2>
+<ul>
+<li>Permite explicar el vuelo de los aviones.</li>
+<li>Se aplica en sistemas hidráulicos.</li>
+<li>Es utilizado en equipos médicos.</li>
+<li>Ayuda en el diseño de tuberías y conductos.</li>
+</ul>
+</section>
+<section class="card" id="ejemplo">
+<h2>Ejemplo interactivo</h2>
+<p>Presiona el botón para observar una explicación sencilla del principio de Bernoulli.</p>
+<button onclick="mostrarEjemplo()">Mostrar explicación</button>
+<p id="resultado"></p>
+</section>
+</div>
+<footer>
+<p>Actividad SENA - Publicación Web con GitHub y Render</p>
+</footer>
+<script>
+function mostrarEjemplo(){
+document.getElementById("resultado").innerHTML="Cuando el aire circula más rápido sobre el ala de un avión, la presión disminuye, generando sustentación.";
+}
+</script>
+</body>
+</html>
